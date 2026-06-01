@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omar Nassar | Athlete Profile</title>
+    <!-- FontAwesome Icons Link -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <!-- Google Fonts Infrastructure Links -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Oswald:wght@700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Link to your external stylesheet file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SINGLE IMMERSIVE AREA -->
+    <main>
+        <section class="hero">
+            <div class="hero-inner">
+                
+                <!-- BRANDING CONTAINER INSIDE THE CENTER PLAYSPACE -->
+                <div class="center-brand-box">
+                    <img src="lion.png" alt="Lion Logo" class="brand-logo-img">
+                </div>
+
+                <span class="badge">Professional Athlete Profile</span>
+                <h1 class="hero-main-title">Omar Nassar</h1>
+				<h1 class="hero-main-title"><em>Lion</em> </h1>
+                <p class="hero-desc">10 continuous years of basketball career dominance. Built in elite, high-tempo local tournament structures.</p>
+                <div class="hero-buttons">
+                    <a href="mailto:nassar.omar0911@gmail.com" class="action-btn">
+                        <span>Contact Lion</span>
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                    <a href="#media-library" class="action-btn secondary-btn">
+                        <span>Media Hub</span>
+                        <i class="fa-solid fa-images"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- MEDIA LIBRARY SECTION -->
+        <section id="media-library" class="media-section">
+            <div class="section-header">
+                <h2 class="section-title">Performance Media Hub</h2>
+                <p class="section-subtitle">A decade of verified game highlights and court documentation.</p>
+                
+                <!-- Filter Toggle Tabs -->
+                <div class="media-tabs">
+                    <button class="tab-btn active" onclick="switchMediaTab('photos')">
+                        <i class="fa-solid fa-camera"></i> Action Photos
+                    </button>
+                    <button class="tab-btn" onclick="switchMediaTab('videos')">
+                        <i class="fa-solid fa-video"></i> Scouting Videos
+                    </button>
+                </div>
+            </div>
+
+            <!-- Photos Grid -->
+            <div id="photos-grid" class="media-grid fade-in">
+                <div class="media-card">
+                    <img src="https://unsplash.com" alt="Omar Game Action">
+                    <div class="media-info"><h5>International Tournament</h5></div>
+                </div>
+                <div class="media-card">
+                    <img src="https://unsplash.com" alt="Omar Jump Shot">
+                    <div class="media-info"><h5>Perimeter Execution</h5></div>
+                </div>
+                <div class="media-card">
+                    <img src="https://unsplash.com" alt="Omar Training">
+                    <div class="media-info"><h5>Pre-Season Preparation</h5></div>
+                </div>
+            </div>
+
+            <!-- NATIVE LOCAL VIDEO STORAGE CONTAINERS -->
+            <div id="videos-grid" class="media-grid video-grid hidden fade-in">
+                <div class="video-card">
+                    <div class="video-player-wrapper">
+                        <video controls playsinline preload="metadata" class="local-video-element">
+                            <source src="3points.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <h4>3-Points Shooting</h4>
+                </div>
+                <div class="video-card">
+                    <div class="video-player-wrapper">
+                        <video controls playsinline preload="metadata" class="local-video-element">
+                            <source src="drills.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <h4>Drills</h4>
+                </div>
+            </div>
+        </section>
+		<!-- REPLACEMENT CODE FOR YOUR HTML TIMELINE SECTION -->
+		<section id="career-timeline" class="timeline-section">
+			<div class="section-header">
+				<h2 class="section-title">The Lion's Ascent</h2>
+				<p class="section-subtitle">Chronological breakdown of structural training, historical photos, and academy numbers.</p>
+			</div>
+
+			<div class="timeline-container">
+				<!-- Phase 1: Age 5 - 8 -->
+				<div class="timeline-row">
+					<div class="timeline-badge-year">Age 5 - 8</div>
+					<div class="timeline-content-box split-layout">
+						<div class="timeline-text-side">
+							<h3>Foundation Phase - Hoops</h3>
+							<span class="academy-tag"><i class="fa-solid fa-graduation-cap"></i> Early Development Club</span>
+							<p>Stepped onto the hardwood at age 5, initiating professional coordination matrices. Focused extensively on standard dribbling tracks, fundamental shooting form mechanics, and spatial floor awareness during his earliest formational years.</p>
+						</div>
+						<div class="timeline-media-side">
+							<!-- NEW: Jersey Number Floating Callout -->
+							<div class="jersey-callout"><span>#3</span>JERSEY</div>
+							<!-- NEW: Historical Photo Frame Location -->
+							<div class="era-photo-frame">
+								<img src="hoops.jpg" alt="Omar Age 5-8 Action">
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Phase 2: Age 9 - 12 -->
+				<div class="timeline-row">
+					<div class="timeline-badge-year">Age 9 - 10</div>
+					<div class="timeline-content-box split-layout">
+						<div class="timeline-text-side">
+							<h3>International - JAM</h3>
+							<span class="academy-tag"><i class="fa-solid fa-shield-halved"></i> Elite Youth Academy</span>
+							<p>Transformed into high-tempo, structured basketball programs. Developed specialized tactical execution parameters, court-vision reads, and advanced ball-handling under defensive pressure, earning regional MVP recognition tracks.</p>
+						</div>
+						<div class="timeline-media-side">
+							<div class="jersey-callout"><span>#30</span>JERSEY</div>
+							<div class="era-photo-frame">
+								<img src="jam.jpg" alt="Omar Age 9-10 Action">
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Phase 3: Age 13 - Present -->
+				<div class="timeline-row">
+					<div class="timeline-badge-year">Age 10 - 12</div>
+					<div class="timeline-content-box split-layout">
+						<div class="timeline-text-side">
+							<h3>Elite Tier - Riyadi</h3>
+							<span class="academy-tag"><i class="fa-solid fa-globe"></i> International Select Team</span>
+							<p>Integrated directly into premier elite basketball training setups. Transitioned seamlessly into anchoring high-leverage local tournaments and competing across international club schedules, testing performance grit against top global prospects.</p>
+						</div>
+						<div class="timeline-media-side">
+							<div class="jersey-callout"><span>#30</span>JERSEY</div>
+							<div class="era-photo-frame">
+								<img src="riyadi.jpg" alt="Omar Age 10 - 12 Action">
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+        
+		
+    </main>
+
+    <!-- JavaScript Navigation Control for Tabbing Engine -->
+    <script>
+        function switchMediaTab(type) {
+            const photoGrid = document.getElementById('photos-grid');
+            const videoGrid = document.getElementById('videos-grid');
+            const buttons = document.querySelectorAll('.tab-btn');
+
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.currentTarget.classList.add('active');
+
+            if (type === 'photos') {
+                photoGrid.classList.remove('hidden');
+                videoGrid.classList.add('hidden');
+            } else {
+                photoGrid.classList.add('hidden');
+                videoGrid.classList.remove('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
